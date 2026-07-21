@@ -26,6 +26,7 @@ func hello(w http.ResponseWriter, req *http.Request) {
 		http.Error(w, err.Error(), http.StatusInternalServerError)
 		return
 	}
+
 }
 
 func headers(w http.ResponseWriter, req *http.Request) {
